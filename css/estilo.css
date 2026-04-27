@@ -1,0 +1,450 @@
+body {
+    margin: 0;
+    padding-top: 50px;
+    background: #1d1d1d;
+    font-family: Arial, sans-serif;
+}
+
+.menuSticky {
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9999;
+    height: auto;
+    margin-bottom: 0;
+}
+
+.opcion,
+.dropbtn {
+    display: inline-block;
+    color: white;
+    text-align: center;
+    padding: 14px;
+    text-decoration: none;
+    transition: 0.3s;
+
+}
+
+/* Hover del menu */
+.opcion:hover,
+.dropdown:hover .dropbtn {
+    background-color: #555;
+    color: #ff11f7;
+}
+
+/* Hover del contenido desplegable */
+.dropdown-content a:hover {
+    background-color: #f1f1f1;
+    color: black;
+}
+
+/* Estilo de la lista para que se vea como barra */
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #333;
+}
+
+li {
+    float: left;
+}
+
+/* ANIMACION */
+.stroke {
+    width: 400px;
+    height: 3px;
+    background: rgba(255, 255, 255, 0.2);
+    margin: 100px auto;
+    position: relative;
+    overflow: visible;
+}
+
+/* LINEA DIBUJADA */
+.stroke:before {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: #1d1d1d;
+    animation: draw 3s infinite linear;
+    z-index: 1;
+}
+
+/* AVION*/
+.stroke:after {
+    content: '\f072';
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    position: absolute;
+    top: -25px;
+    left: 0;
+    font-size: 40px;
+    color: #ff11f7;
+
+    text-shadow:
+
+        -24px 0 rgba(255, 17, 247, 0.2);
+
+    animation: draw 3s infinite linear;
+    z-index: 2;
+}
+
+/* TABLA */
+table {
+    margin: 40px auto;
+    color: white;
+    border-collapse: collapse;
+}
+
+td,
+th {
+    border: 1px solid white;
+    padding: 10px;
+}
+
+/* DISPLAY */
+.block {
+    background: #0000ff;
+    color: white;
+    padding: 10px;
+    margin: 5px;
+    display: block;
+}
+
+.inline {
+    background: #ff11f7;
+    color: white;
+    padding: 10px;
+    margin: 5px;
+    display: inline;
+}
+
+.inline-block {
+    background: steelblue;
+    color: white;
+    padding: 10px;
+    margin: 5px;
+    display: inline-block;
+    width: 100px;
+}
+
+.iconos {
+    display: inline-block;
+    vertical-align: top;
+    width: 17%;
+    height: 200px;
+    margin: 1%;
+    box-sizing: border-box;
+    padding: 20px;
+    background-color: #ffffff;
+    box-shadow: 10px 10px 12px -7px rgba(0, 0, 0, 0.19);
+    margin-top: 10px;
+}
+
+/* Estilo base de los iconos */
+.imgpro {
+    transition: filter 0.3s ease, opacity 0.3s ease;
+    opacity: 0.8;
+
+}
+
+/* HOVER: Se vuelve totalmente nitido y brilla un poco */
+.imgpro:hover {
+    opacity: 1;
+    filter: brightness(1.2);
+    cursor: pointer;
+}
+
+/* Contenedor de los logos del menu */
+.logos-contenedor {
+    position: relative;
+    width: 80px;
+    height: 46px;
+    float: left;
+    margin-right: 10px;
+}
+
+/* estilos logos menu */
+.roja-mini,
+.azul-mini {
+    width: 35px;
+    height: 35px;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.roja-mini {
+    background-color: #ff11f7;
+    top: 5px;
+    left: 10px;
+    z-index: 2;
+}
+
+.azul-mini {
+    background-color: #0000ff;
+    top: 10px;
+    left: 20px;
+    z-index: 1;
+}
+
+/* ajuste de los logos dentro del cuadro */
+.roja-mini img,
+.azul-mini img {
+    width: 70%;
+    height: auto;
+}
+
+.imgpro {
+    display: block;
+    padding-top: 5px;
+    margin: 0 auto;
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+
+.categorias {
+    margin-top: 60px;
+    text-align: center;
+}
+
+/*  LOGOS CUADROS DE AREOMEXICO */
+.roja,
+.azul {
+    width: 100px;
+    height: 100px;
+    position: fixed;
+}
+
+.roja {
+    background-color: #ff11f7;
+    top: 20px;
+    left: 20px;
+}
+
+.azul {
+    background-color: #0000ff;
+    top: 50px;
+    left: 50px;
+}
+
+.roja img,
+.azul img {
+    width: 70%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.opcion {
+    display: inline-block;
+    color: white;
+    text-align: center;
+    padding: 14px;
+    text-decoration: none;
+}
+
+.dropbtn {
+    display: inline-block;
+    color: white;
+    text-align: center;
+    padding: 14px;
+    text-decoration: none;
+}
+
+.dropdown {
+    display: inline-block;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+}
+
+a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    text-align: left;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+
+
+#slideshow {
+    text-align: center;
+    overflow: hidden;
+    height: 510px;
+    width: 728px;
+    margin: 40px auto;
+    margin-bottom: 400px;
+}
+
+.slide-wrapper {
+    width: 3640px;
+    animation: slide 35s infinite ease-in-out;
+}
+
+.imgUno,
+.imgDos,
+.imgTres,
+.imgCuatro,
+.imgCinco {
+    float: left;
+    height: 510px;
+    width: 728px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.imgUno {
+    background-image: url('../img/imagenuno.png');
+    float: left;
+    height: 510px;
+    width: 728px;
+}
+
+.imgDos {
+    background-image: url('../img/imagendos.png');
+    float: left;
+    height: 510px;
+    width: 728px;
+}
+
+.imgTres {
+    background-image: url('../img/imagentres.png');
+    float: left;
+    height: 510px;
+    width: 728px;
+}
+
+.imgCuatro {
+    background-image: url('../img/imagencuatro.png');
+    float: left;
+    height: 510px;
+    width: 728px;
+}
+
+.imgCinco {
+    background-image: url('../img/imagencinco.png');
+    float: left;
+    height: 510px;
+    width: 728px;
+}
+
+.footer-estatico {
+    position: static;
+    background-color: #111;
+    color: #888;
+    padding: 40px 0;
+    margin-top: 50px;
+    width: 100%;
+    text-align: center;
+    border-top: 1px solid #333;
+}
+
+.footer-contenido p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+.enlaces-footer a {
+    display: inline;
+    color: #ff11f7;
+    font-size: 12px;
+    padding: 0 10px;
+}
+
+/* ANIMACION */
+@keyframes draw {
+    0% {
+        transform: translateX(0) scaleX(1);
+    }
+
+    49% {
+        transform: translateX(400px) scaleX(1);
+    }
+
+    50% {
+        transform: translateX(400px) scaleX(-1);
+    }
+
+    100% {
+        transform: translateX(0) scaleX(-1);
+    }
+}
+
+@keyframes slide {
+    0% {
+        margin-left: 0;
+    }
+
+    15% {
+        margin-left: 0;
+    }
+
+    /* Imagen 1 */
+
+    20% {
+        margin-left: -728px;
+    }
+
+    /* Transicion */
+    35% {
+        margin-left: -728px;
+    }
+
+    /* Imagen 2 */
+
+    40% {
+        margin-left: -1456px;
+    }
+
+    /* Transicion */
+    55% {
+        margin-left: -1456px;
+    }
+
+    /* Imagen 3 */
+
+    60% {
+        margin-left: -2184px;
+    }
+
+    /* Transicion */
+    75% {
+        margin-left: -2184px;
+    }
+
+    /* Imagen 4 */
+
+    80% {
+        margin-left: -2912px;
+    }
+
+    /* Transicion */
+    85% {
+        margin-left: -2912px;
+    }
+
+    /* Imagen 5 */
+
+    100% {
+        margin-left: 0;
+    }
+}
